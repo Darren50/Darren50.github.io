@@ -2,7 +2,7 @@
 layout: page
 title: Locked-In
 heading: Locked-In
-subtitle: NUS Orbital 2026 · Apollo 11 · A focus bot and web app that keeps students on task
+subtitle: NUS Orbital 2026, Apollo 11. A focus bot and web app that keeps students on task.
 permalink: /work/locked-in/
 back:
   title: All work
@@ -111,5 +111,5 @@ dependency injection so the timer doesn't know about the database, and facades a
   deleted on the web. Deriving the count from the sessions themselves made adding and deleting symmetric.
 - **3D printing.** Tolerances, cramped cable routing and heat build-up all needed design changes and some sanding.
 
-**Stack:** Raspberry Pi 5 · Python · MediaPipe · Pillow · lgpio · Groq (Whisper, Llama 3.3) · React · Firebase ·
-Firestore · Vitest · pytest · GitHub Actions · Fusion 360
+**Stack:** Raspberry Pi 5, Python, MediaPipe, Pillow, lgpio, Groq (Whisper, Llama 3.3), React, Firebase,
+Firestore, Vitest, pytest, GitHub Actions, Fusion 360

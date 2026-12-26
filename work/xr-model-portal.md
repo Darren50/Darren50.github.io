@@ -2,7 +2,7 @@
 layout: page
 title: XR Model Portal
 heading: XR Model Portal
-subtitle: DSTA internship · 2022 · Laravel, PHP, JavaScript, SQL Server, Blender API
+subtitle: DSTA internship, 2022. Laravel, PHP, JavaScript, SQL Server, Blender API
 permalink: /work/xr-model-portal/
 back:
   title: All work

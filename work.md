@@ -6,6 +6,17 @@ permalink: /work/
 ---
 
 <ul class="list">
+  <li id="homemade-lidar">
+    <span class="when">2026</span>
+    <a class="title" href="{{ '/work/homemade-lidar/' | relative_url }}">Homemade 360° Lidar (in progress)</a>
+    <p>My own spinning lidar, made from a single-point distance sensor, a stepper motor and a Raspberry Pi 5. I'm testing
+      it against a real RPLIDAR A1 to see how close I can get.</p>
+    <div class="tags">
+      <span class="tag">Raspberry Pi 5</span><span class="tag">Python</span><span class="tag">TF-Luna</span>
+      <span class="tag">Stepper Motor</span><span class="tag">UART</span><span class="tag">RPLIDAR A1</span>
+      <span class="tag">Soldering</span><span class="tag">Matplotlib</span>
+    </div>
+  </li>
   <li id="fpga-poker">
     <span class="when">2026</span>
     <a class="title" href="{{ '/work/fpga-poker/' | relative_url }}">FPGA Texas Hold'em</a>

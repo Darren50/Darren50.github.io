@@ -281,6 +281,14 @@ pre code {
     border-radius: 6px;
 }
 
+.prose video.clip {
+    display: block;
+    width: min(100%, 352px);
+    height: auto;
+    margin: 1.5rem auto;
+    border-radius: 6px;
+}
+
 .prose .caption {
     font-size: 0.875rem;
     opacity: 0.75;

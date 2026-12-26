@@ -71,31 +71,60 @@ unwind them.
 
 ## Comparing it with the RPLIDAR
 
-I put both sensors in the same spot and plotted them on the same scale. One small thing I had to fix was that the
-RPLIDAR counts angles clockwise and mine counts anticlockwise, so I flip one of them before plotting.
+I put both sensors in the same spot and scanned with each one. The red dot is the sensor and the axes are in cm.
 
-My first scan looked neat until I compared the two. Mine was a smooth ring, about 48 cm away in every direction. The
-RPLIDAR saw separate surfaces between 15 and 50 cm, with open gaps between them.
+<div class="pair">
+  <figure>
+    <img src="/images/homemade-lidar/scan-homemade.png" alt="Scan from my lidar: 238 points in a rough ring around the sensor">
+    <figcaption>Mine, 238 points</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/homemade-lidar/scan-rplidar.png" alt="Scan from the RPLIDAR A1: 193 points in short separate lines with gaps between them">
+    <figcaption>RPLIDAR A1, 193 points</figcaption>
+  </figure>
+</div>
 
-This couldn't just be a mistake in my angles. Mirroring or rotating a scan can't close its gaps, so my beam had to be hitting something in every direction. The only thing all around the sensor was the desk.
+They should look alike, and they really don't. The RPLIDAR drew short, separate surfaces anywhere from about 15 to 68 cm
+away, with big gaps between them. Mine drew one big ring, with almost every point between 40 and 55 cm.
 
-The most likely cause is that the sensor was tilted slightly downwards. The beam sits about 3 cm above the desk, so a
-tilt of only about 4° is enough for it to hit the desk around 45 cm away. I'll know for sure once I scan again with it
-level.
+This couldn't just be a mistake in my angles. Mirroring or rotating a scan can't turn separate surfaces into a ring, so
+my beam was hitting something almost all the way round. The only thing all around the sensor was the desk.
+
+## What I think went wrong
+
+**The sensor was probably pointing slightly down.** The beam sits about 3 cm above the desk, so a tilt of only 4° makes
+it hit the desk around 43 cm away. That is right in the range of my ring.
+
+**The tilt probably wasn't even.** The ring is about 40 cm away on the right but closer to 50 cm on the left and at the
+bottom. If the sensor were tilted by the same amount the whole way round, I'd expect a proper circle. So I think the
+mount leans or wobbles as it turns.
+
+**Something changed during the sweep.** The scan starts at 0° (the right side) and goes anticlockwise. The first quarter
+is a clean line, but after that the points spread out by a few cm. When it gets back to the start it reads about 45 cm
+instead of 40, so the two ends don't meet. My guess is that the wires tug on the sensor as they twist.
+
+**I'm not sure about the gap at the bottom right.** The RPLIDAR saw something about 21 cm away on that side. The TF-Luna
+can't measure anything closer than 20 cm, so it might have been too close for mine to read. I'd need to mark which way
+both sensors are facing to be sure.
+
+So this scan is mostly a map of my desk. The distance readings themselves seem fine, since the sensor gave steady numbers
+when it wasn't moving. The part I need to fix is how it's mounted.
 
 ## What I learnt so far
 
-- **A clean-looking result can still be wrong.** The ring looked neat, and without the RPLIDAR next to it I might have
-  believed it.
+- **More points doesn't mean a better scan.** Mine had 238 points and the RPLIDAR had 193, but the RPLIDAR's were the
+  ones that showed real objects.
+- **A neat result can still be wrong.** A ring looks like a sensible room scan if you have nothing to compare it with.
 - **Small angles matter.** With the sensor this close to the desk, a few degrees of tilt can ruin the whole scan.
-- **Test one part at a time.** I knew the sensor and the serial code worked before I added the motor, so when the scan
-  looked odd I could go straight to checking how it was mounted.
+- **Test one part at a time.** I had already checked the sensor without the motor, so I knew to look at the mounting
+  first.
 
 ## What's next
 
-1. Level the sensor, raise it higher off the desk, and run the comparison again.
-2. Add a slip ring so it can spin continuously without twisting the wires.
-3. Mount it on a 4WD robot and use it for mapping.
+1. Make a stiffer mount, level the sensor and raise it higher off the desk.
+2. Mark the 0° direction on both sensors, then run the comparison again with both plots on the same scale.
+3. Add a slip ring so it can spin continuously without twisting the wires.
+4. Mount it on a 4WD robot and use it for mapping.
 
 ## Code
 

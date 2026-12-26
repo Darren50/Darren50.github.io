@@ -289,6 +289,29 @@ pre code {
     border-radius: 6px;
 }
 
+.prose .pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.prose .pair figure {
+    margin: 0;
+}
+
+.prose .pair img {
+    width: 100%;
+    margin: 0;
+}
+
+.prose .pair figcaption {
+    font-size: 0.875rem;
+    opacity: 0.75;
+    text-align: center;
+    margin-top: 0.4rem;
+}
+
 .prose .caption {
     font-size: 0.875rem;
     opacity: 0.75;

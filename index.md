@@ -19,16 +19,3 @@ classes, I like tinkering with hardware, and I write about what I learn along th
 - Long-distance running, gymming and Lichess puzzles when I need a break.
 
 More about me [here](/about/), or see things I've built [here](/work/).
-
-## Recent posts
-
-<ul class="list">
-{% for post in site.posts limit: 5 %}
-  <li>
-    <span class="when">{{ post.date | date: '%b %-d, %Y' }}</span>
-    <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  </li>
-{% else %}
-  <li class="muted">No posts yet.</li>
-{% endfor %}
-</ul>

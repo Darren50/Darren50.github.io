@@ -31,7 +31,7 @@ permalink: /work/
   <li id="locked-in">
     <span class="when">2026</span>
     <a class="title" href="{{ '/work/locked-in/' | relative_url }}">Locked-In</a>
-    <p>An AI-assisted physical study companion for NUS Orbital (Apollo 11). A Raspberry Pi 5 bot with camera-based focus
+    <p>An AI-assisted physical study companion for NUS Orbital (Apollo 11, the second-highest tier). A Raspberry Pi 5 bot with camera-based focus
       detection pauses your Pomodoro timer when you drift off, and a React web app syncs tasks and study sessions in
       real time.</p>
     <div class="tags">
@@ -40,6 +40,16 @@ permalink: /work/
       <span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">pytest</span>
       <span class="tag">Vitest</span><span class="tag">GitHub Actions</span><span class="tag">Fusion 360</span>
       <span class="tag">3D Printing</span>
+    </div>
+  </li>
+  <li id="alex-to-the-rescue">
+    <span class="when">2026</span>
+    <span class="title">Alex to the Rescue</span>
+    <p>A search-and-rescue robot built as a team for CG2111A. The Arduino Mega is programmed in bare-metal C and streams
+      its sensor data to a Raspberry Pi over TCP in real time, with LIDAR mapping using SLAM.</p>
+    <div class="tags">
+      <span class="tag">Arduino Mega</span><span class="tag">Bare-metal C</span><span class="tag">Raspberry Pi</span>
+      <span class="tag">TCP</span><span class="tag">LIDAR</span><span class="tag">SLAM</span>
     </div>
   </li>
   <li>

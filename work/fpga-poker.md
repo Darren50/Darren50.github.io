@@ -145,6 +145,7 @@ The finished design uses about 14,700 LUTs, roughly 70% of the Basys 3's Artix-7
 
 - **Verilog:** RTL design of finite state machines, `generate` blocks for parallel hardware, parameterised modules,
   combinational lookup tables and pixel-by-pixel display logic
+- **Verification:** testbenches checked against Python and C reference models
 - **FPGA development:** Vivado synthesis and implementation, meeting timing at 100 MHz with pipelining, resource
   budgeting on an Artix-7, pin constraints (XDC) and on-board debugging on the Basys 3
 - **Digital design:** fixed-point arithmetic without dividers, pseudo-random number generation, clock-domain

@@ -1,5 +1,5 @@
 title: Darren Toh
-description: Computer Engineering @ NUS. Notes on things I build and learn.
+description: Computer Engineering @ NUS. Things I build and learn.
 url: https://darren50.github.io
 author: Darren Toh
 email: darrentoh50@gmail.com
@@ -17,23 +17,14 @@ nav:
     url: /about/
   - title: Work
     url: /work/
-  - title: Blog
-    url: /blog/
 
-permalink: /blog/:year/:title/
+permalink: pretty
 markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
 
-defaults:
-  - scope:
-      type: posts
-    values:
-      layout: post
-
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
 
 exclude:

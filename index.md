@@ -6,7 +6,7 @@ title: Home
 # Hi, I'm Darren.
 
 I'm a Year 2 Computer Engineering student at the [National University of Singapore](https://www.nus.edu.sg). In between
-classes, I like tinkering with hardware, and I write about what I learn along the way.
+classes, I like tinkering with hardware, and I write up my projects here.
 
 ## Now
 

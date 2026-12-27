@@ -12,7 +12,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {% seo %}
-    {% feed_meta %}
 </head>
 
 <body>
@@ -45,14 +44,6 @@
             {% unless page.sidebar == false %}
             <aside class="sidebar">
                 <section>
-                    <h4>Latest posts</h4>
-                    {% for post in site.posts limit: 3 %}
-                    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-                    {% else %}
-                    <p class="muted">Nothing yet. Soon!</p>
-                    {% endfor %}
-                </section>
-                <section>
                     <h4>Elsewhere</h4>
                     <a href="{{ '/work/' | relative_url }}">Selected work</a>
                     <a href="{{ '/about/' | relative_url }}">About me</a>
@@ -69,7 +60,6 @@
 
         <footer class="footer">
             © {{ site.time | date: '%Y' }} {{ site.author }}.
-            <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
         </footer>
     </div>
 </body>

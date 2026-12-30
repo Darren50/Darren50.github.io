@@ -9,8 +9,8 @@ back:
   url: /work/
 ---
 
-I used an RPLIDAR in a robotics module, but it was a black box to me. I could use the data it gave me without really
-knowing how it worked inside. So I'm building my own.
+I used an RPLIDAR in a robotics module (CG2111), but back then it was a black box to me and we didn't really get to explore as much with it. I could use the data it gave me without really
+knowing how it worked inside. In addition, the lidar is one of the more expensive components, roughly > SGD 100, hence I'm attempting to  build a cheaper version my own.
 
 It uses a TF-Luna, which is a time-of-flight sensor that only measures distance to a single point. I spin it with a
 28BYJ-48 stepper motor and read everything on a Raspberry Pi 5. To find out if it's any good, I compare it against a

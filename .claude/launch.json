@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8123"],
+      "port": 8123
+    },
+    {
+      "name": "site-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8124", "--directory", "C:\\Users\\darre\\AppData\\Local\\Temp\\claude\\C--Users-darre-OneDrive-Documents-GitHub-Darren50-github-io\\4165c18d-9854-4e61-8d52-669106c57859\\scratchpad\\_site"],
+      "port": 8124
+    }
+  ]
+}

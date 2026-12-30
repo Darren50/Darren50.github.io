@@ -1,7 +1,7 @@
 <div class="wip" markdown="0">
   <svg viewBox="0 0 360 180" role="img" aria-label="A smiling road barrier with a sign saying work in progress, next to a tiny spinning lidar">
     <defs>
-      <clipPath id="wip-board"><rect x="52" y="46" width="196" height="44" rx="10"/></clipPath>
+      <clipPath id="wip-board-{{ include.id | default: 'end' }}"><rect x="52" y="46" width="196" height="44" rx="10"/></clipPath>
     </defs>
     <ellipse cx="170" cy="166" rx="150" ry="6" fill="#000" opacity=".25"/>
     <g class="wip-body">
@@ -10,7 +10,7 @@
       <g class="wip-lamp wip-lamp-2"><circle cx="218" cy="32" r="19" fill="#ffc53d" opacity=".25"/><circle cx="218" cy="32" r="10" fill="#ffc53d"/></g>
       <rect x="74" y="40" width="16" height="8" rx="2" fill="#5b616b"/>
       <rect x="210" y="40" width="16" height="8" rx="2" fill="#5b616b"/>
-      <g clip-path="url(#wip-board)">
+      <g clip-path="url(#wip-board-{{ include.id | default: 'end' }})">
         <rect x="52" y="46" width="196" height="44" fill="#fff6ea"/>
         <path class="wip-stripes" d="M-8 96 L32 40 M32 96 L72 40 M72 96 L112 40 M112 96 L152 40 M152 96 L192 40 M192 96 L232 40 M232 96 L272 40 M272 96 L312 40 M312 96 L352 40" stroke="#ff8a3d" stroke-width="17" fill="none"/>
       </g>

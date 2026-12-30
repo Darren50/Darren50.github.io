@@ -2,7 +2,6 @@
 layout: page
 title: FPGA Texas Hold'em
 heading: FPGA Texas Hold'em
-subtitle: NUS EE2026 Digital Design project. Poker built entirely in hardware on a Basys 3 FPGA, with Monte Carlo AI opponents.
 permalink: /work/fpga-poker/
 back:
   title: All work

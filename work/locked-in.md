@@ -2,7 +2,6 @@
 layout: page
 title: Locked-In
 heading: Locked-In
-subtitle: NUS Orbital 2026, Apollo 11. A focus bot and web app that keeps students on task.
 permalink: /work/locked-in/
 back:
   title: All work

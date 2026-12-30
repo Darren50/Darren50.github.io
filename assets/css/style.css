@@ -555,3 +555,108 @@ model-viewer {
         margin: 0;
     }
 }
+
+/* ---------- work in progress barrier (_includes/wip.html) ---------- */
+.wip {
+    max-width: 380px;
+    margin: 3rem auto 1rem;
+    text-align: center;
+}
+
+.wip svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wip p {
+    margin: 0.5rem 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.wip svg * {
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.wip .wip-body {
+    transform-origin: 50% 100%;
+    animation: wip-sway 3s ease-in-out infinite;
+}
+
+.wip .wip-stripes {
+    animation: wip-slide 1.6s linear infinite;
+}
+
+.wip .wip-lamp {
+    animation: wip-blink 1.2s ease-in-out infinite;
+}
+
+.wip .wip-lamp-2 {
+    animation-delay: -0.6s;
+}
+
+.wip .wip-eyes {
+    animation: wip-eyes 4s infinite;
+}
+
+.wip .wip-lens {
+    animation: wip-lens 1.6s linear infinite;
+}
+
+.wip .wip-ping {
+    animation: wip-ping 1.6s ease-out infinite;
+}
+
+.wip .wip-ping-2 {
+    animation-delay: 0.25s;
+}
+
+@keyframes wip-sway {
+    0%, 100% { transform: rotate(-1.5deg); }
+    50% { transform: rotate(1.5deg); }
+}
+
+@keyframes wip-slide {
+    to { transform: translateX(-40px); }
+}
+
+@keyframes wip-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+@keyframes wip-eyes {
+    0%, 94%, 100% { transform: scaleY(1); }
+    97% { transform: scaleY(0.1); }
+}
+
+@keyframes wip-lens {
+    0% { transform: translateX(-9px) scaleX(0.2); }
+    25% { transform: translateX(0) scaleX(1); }
+    50% { transform: translateX(9px) scaleX(0.2); opacity: 1; }
+    51% { transform: translateX(9px) scaleX(0.2); opacity: 0; }
+    99% { transform: translateX(-9px) scaleX(0.2); opacity: 0; }
+    100% { transform: translateX(-9px) scaleX(0.2); opacity: 1; }
+}
+
+@keyframes wip-ping {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* less motion: keep the blinking, stop anything that moves around */
+@media (prefers-reduced-motion: reduce) {
+    .wip .wip-body,
+    .wip .wip-stripes,
+    .wip .wip-lens {
+        animation: none;
+    }
+
+    .wip .wip-lamp,
+    .wip .wip-ping {
+        animation-duration: 2.4s;
+    }
+}

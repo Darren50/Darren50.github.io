@@ -2,7 +2,7 @@
 layout: page
 title: Homemade 360° Lidar
 heading: Homemade 360° lidar (in progress)
-subtitle: Personal project, 2026. Building my own spinning lidar and testing it against a real one.
+subtitle: Personal project done in 2026. Building my own spinning lidar and testing it against a real one.
 permalink: /work/homemade-lidar/
 back:
   title: All work
@@ -135,3 +135,5 @@ when it wasn't moving. The part I need to fix is how it's mounted.
 
 **Parts and tools:** Raspberry Pi 5, TF-Luna, 28BYJ-48 stepper motor, ULN2003 driver, RPLIDAR A1, Python, pyserial,
 gpiozero, Matplotlib
+
+{% include wip.html %}

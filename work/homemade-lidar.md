@@ -13,7 +13,12 @@ back:
 I used an RPLIDAR in a robotics module (CG2111A), but back then it was a black box to me and we didn't really get to explore as much with it. I could use the data it gave me without really
 knowing how it worked inside. In addition, the lidar is one of the more expensive components, roughly > SGD 100, hence I'm attempting to build a cheaper version of my own.
 
-It uses a TF-Luna, which is a time-of-flight sensor that only measures distance to a single point. I spin it with a
+![Online listings for RPLIDAR sensors, from S$138.68 to S$826.60](/images/homemade-lidar/rplidar-prices.jpg)
+
+RPLIDAR prices I found online. The A1 is the cheapest here at S$138.68.
+{: .caption}
+
+Mine uses a TF-Luna, which is a time-of-flight sensor that only measures distance to a single point. I spin it with a
 28BYJ-48 stepper motor and read everything on a Raspberry Pi 5. To find out if it's any good, I compare it against a
 real RPLIDAR A1.
 
